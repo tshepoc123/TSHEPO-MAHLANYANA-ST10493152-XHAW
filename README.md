@@ -1,46 +1,70 @@
 # TSHEPO-MAHLANYANA-ST10493152-XHAW
-Empowering the Nation – Mobile Application Project 
+Empowering the Nation
+Vocational Training Web & Mobile Application
+ Overview
+Empowering the Nation is a small-to-mid-size business (SME) founded by Precious Radebe with the aim of offering vocational training for gardeners and domestic workers. The project includes:
+•	A Website (HTML, CSS, JavaScript)
+•	A Mobile App (Kotlin + XML in Android Studio)
+Both platforms provide information about the courses offered, contact details, and a course fee calculator to help learners estimate their training costs.
 
-Introduction 
+ Website Features
+•	Home Page – Introduction to the business and its goals.
+•	Courses Page – List of available six-month and six-week training programs.
+•	Course Details Pages – Individual pages with course descriptions and images for:
+o	First Aid
+o	Sewing
+o	Life Skills
+o	Landscaping
+o	Child Minding
+o	Garden Maintenance
+o	Cooking
+•	Calculations Page – Interactive fee calculator (R1500 for six-month courses, R750 for six-week courses).
+•	Contact Page – Provides contact information for enrollment and inquiries.
 
-The Empowering the Nation project is a mobile application designed to support learners by providing accessible and interactive educational content. The app was developed as part of the Higher Certificate in Mobile Application and Web Development program, with the aim of applying mobile development and design principles in a practical, client-focused solution. 
+Mobile App Features
+Developed in Android Studio (Kotlin + XML) with a layout and style that matches the website.
+•	Home Screen – Welcome page with navigation to all sections.
+•	Course List Screen – Displays all courses with navigation to detailed pages.
+•	Course Detail Screens – Scrollable pages with an image + detailed description (same seven courses as the website).
+•	Calculations Screen – Fee calculator with checkboxes for course selection and a button to calculate the total.
+•	Contact Screen – Business contact information.
 
-The project demonstrates the integration of Android development tools, Kotlin programming, and Gradle build management to create a functional prototype aligned with user needs. 
+Technology Stack
+Web
+•	HTML5
+•	CSS3
+•	JavaScript
+Mobile App
+•	Kotlin (Android)
+•	XML (UI Design)
+•	Android Studio
 
-Client Needs 
+ Course Fee Structure
+•	Six-Month Courses → R1500 each
+•	Six-Week Courses → R750 each
+Both the website and mobile app provide an easy-to-use calculator to compute total costs.
 
-The client required a simple and user-friendly mobile application to: 
+ How to Run
+Website
+1.	Open the index.html file in a web browser.
+2.	Navigate using the menu to access course details, calculator, and contact info.
+Mobile App
+1.	Open the project in Android Studio.
+2.	Sync Gradle and build the project.
+3.	Run on an emulator or physical Android device.
 
-Provide an accessible platform for learning resources. 
+ Target Audience
+•	Domestic workers seeking professional training.
+•	Gardeners looking to improve their skills.
+•	Individuals wanting vocational development in cooking, sewing, life skills, and first aid.
 
-Offer a clean and professional interface that appeals to learners. 
+ Contact
+•	Empowering the Nation
+•	Phone: +27 11 123 4567
+•	Email: info@empoweringthenation.co.za
+•	Address: Johannesburg, South Africa
 
-Ensure easy navigation between different sections of the app. 
-
-Reflect the organization’s identity through branding and design. 
-
-The solution needed to balance functionality and usability, ensuring that even users with limited technical experience could navigate the app. 
-
-Design 
-
-The design of the application follows UI and UX best practices to ensure clarity and engagement. Key design considerations include: 
-
-Layout: A structured screen flow that separates content into logical sections. 
-
-Navigation: Simple navigation patterns to move between pages with minimal complexity. 
-
-Consistency: Consistent colour schemes, typography, and icons to reinforce brand identity. 
-
-Responsiveness: Layouts tested for adaptability across various Android screen sizes. 
-
-The project makes use of Kotlin for app logic and Gradle for dependency management and builds. The design process emphasized both technical functionality and visual appeal. 
-
-Logo 
-
-A dedicated logo was created to represent Empowering the Nation. The logo symbolizes growth, learning, and accessibility, aligning with the app’s mission. It was incorporated into the interface to build brand recognition and a professional identity for the project. 
 
  
 
-Conclusion 
 
-The Empowering the Nation mobile application successfully meets the client’s requirements by combining intuitive design, accessible navigation, and a consistent visual identity. The project demonstrates practical application of mobile development concepts and lays the groundwork for future enhancements, such as expanding content or integrating interactive features. 
